@@ -3,14 +3,29 @@
 <head>
   <meta charset="utf-8">
   <title>MotoDash Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    /* Oculta el contenido visual; deja el link accesible para el crawler */
+    body { margin:0; background:#fff; color:#fff; }
+    .fallback { position:absolute; left:-9999px; top:-9999px; }
+  </style>
 </head>
-<body style="background:#000; color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh;">
-  <h1>MotoDash Pro</h1>
-  <p><a href="https://play.google.com/store/apps/details?id=com.johnatapp.motodashpro" style="color:#42A5F5; font-size:20px;">Abrir en Google Play</a></p>
+<body>
+  <p class="fallback">
+    <a href="https://play.google.com/store/apps/details?id=com.johnatapp.motodashpro">
+      Abrir en Google Play
+    </a>
+  </p>
   <script>
-    setTimeout(() => {
-      location.href = "https://play.google.com/store/apps/details?id=com.johnatapp.motodashpro";
-    }, 500);
+    // Redirige casi instantáneo. Ajustá si hiciera falta.
+    setTimeout(function () {
+      location.replace("https://play.google.com/store/apps/details?id=com.johnatapp.motodashpro");
+    }, 30);
   </script>
+  <noscript>
+    <p><a href="https://play.google.com/store/apps/details?id=com.johnatapp.motodashpro">
+      Abrir en Google Play
+    </a></p>
+  </noscript>
 </body>
 </html>
